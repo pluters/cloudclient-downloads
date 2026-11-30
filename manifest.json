@@ -1,17 +1,17 @@
 {
   "profiles": {
     "forge-1.8.9": {
-      "version": "1.32.0",
+      "version": "1.33.0",
       "minecraft": "1.8.9",
       "loader": {
         "forge": "11.15.1.2318"
       },
       "mods": [
         {
-          "file": "cloudclient-forge-mc1.8.9-1.32.0.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.32.0.jar",
-          "sha512": "0d29dd210ca78f373790c810c41d1e144b0a6d6e560fe5bd9fd328e35595211ffc3c88d6a67f8c4ede766a765805257f91c796d017a0b88d840a9fdfc6173474",
-          "size": 3383769
+          "file": "cloudclient-forge-mc1.8.9-1.33.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.33.0.jar",
+          "sha512": "da1879e8fd7e07a79dfb43b4b43078a34a71374e34f87d8a011562c0f21fd096cde718a87a521d70580f3494ee25db65039f5592aaa389a56681d631efa60606",
+          "size": 3397085
         },
         {
           "file": "OptiFine_1.8.9_HD_U_M5.jar",
@@ -46,17 +46,17 @@
       ]
     },
     "fabric-1.21.11": {
-      "version": "1.82.0",
+      "version": "1.83.0",
       "minecraft": "1.21.11",
       "loader": {
         "fabric": "0.19.3"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc1.21.11-1.82.0.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.82.0.jar",
-          "sha512": "27c0b2772463577a5a16f8ebe0272262238f8a268eab113208472dca15790a11e4ca40266fb4076bc5e826ecffe91db4f40a810e0ed5d4a6e929bb7d6213ed10",
-          "size": 2357446
+          "file": "cloudclient-fabric-mc1.21.11-1.83.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.83.0.jar",
+          "sha512": "62fb1d464a4d402b47aaa951ec1ae9454cf261cbbcb99bc0b9e52a13e29b4c00c165f43b1fc10a15c06e22f68b97da6ce05bc39818824615269068abc5567af9",
+          "size": 2372329
         },
         {
           "file": "fabric-api-0.141.6+1.21.11.jar",
@@ -165,6 +165,16 @@
   },
   "changelog": [
     {
+      "date": "2026-11-30",
+      "fabric": "1.83.0",
+      "forge": "1.33.0",
+      "notes": [
+        "Media player: volume slider for the playing app on the pause menu (hover the speaker, drag, scroll or click to mute)",
+        "Media player: fixed a small bug with the shuffle button and some HQ stuff",
+        "New auto requeue in macros: joins another game of the same mode when a game ends"
+      ]
+    },
+    {
       "date": "2026-11-29",
       "fabric": "1.82.0",
       "forge": "1.32.0",
@@ -260,14 +270,6 @@
         "Fixed Hurmple's stupid fucking fuckass mouse side button shit ass fucking stupid dumb bug",
         "Added raw input under camera, mouse.",
         "Each hitbox type (players, projectiles, mobs and more) now has its own line thickness slider, replacing the single thickness slider. You're welcome Kyld."
-      ]
-    },
-    {
-      "date": "2026-10-07",
-      "fabric": "1.72.3",
-      "forge": "1.24.3",
-      "notes": [
-        "Custom capes!!! Just add a png or gif and you can resize it and move it around etc. (Its so badly implemented please dont spam it and report bugs plsplsplsplsplsplspslspsls)"
       ]
     }
   ]
