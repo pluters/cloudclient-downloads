@@ -1,17 +1,23 @@
 {
   "profiles": {
     "forge-1.8.9": {
-      "version": "1.33.2",
+      "version": "1.34.0",
       "minecraft": "1.8.9",
       "loader": {
         "forge": "11.15.1.2318"
       },
       "mods": [
         {
-          "file": "cloudclient-forge-mc1.8.9-1.33.2.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.33.2.jar",
-          "sha512": "b6a1bac4cf665206c3b8d5e26b597181a5a6dc9089cea8d88f9c9cb286c26c28fcfd167662a23b2882fe848c380387ebdac086c7ffb1db9cfa22a00cf17d861c",
-          "size": 3397800
+          "file": "cloudclient-forge-mc1.8.9-1.34.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.34.0.jar",
+          "sha512": "7ae0e184e7cf13688c3fb680f15b47da6edd778b5e905c9888925623ce6ee8d78134fc96e4ad416b174462ff4fd4d929b3f3c719ff94af320de4666d727c5a21",
+          "size": 3409614
+        },
+        {
+          "file": "HypixelModAPI-1.0.3.jar",
+          "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/2N48727l/HypixelModAPI-1.0.3.jar",
+          "sha512": "19b594c864e0f6bc64d0f13142e5e0d23449bf150b1d1850eb80df8b08687c7ad33e9a9856d8235a932333b1e67ac87b91ba07c591a9cd16f5ebf90ebb230d86",
+          "size": 59910
         },
         {
           "file": "OptiFine_1.8.9_HD_U_M5.jar",
@@ -46,23 +52,29 @@
       ]
     },
     "fabric-1.21.11": {
-      "version": "1.83.2",
+      "version": "1.84.0",
       "minecraft": "1.21.11",
       "loader": {
         "fabric": "0.19.3"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc1.21.11-1.83.2.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.83.2.jar",
-          "sha512": "8902d1689e9e911aa14899a5739f5020e765dd1a8ad09c82f96eebdbe2a41cca45813543535b41872fd50541f213a4ac83c4d8683e621029422bfce0b211d558",
-          "size": 2373174
+          "file": "cloudclient-fabric-mc1.21.11-1.84.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.84.0.jar",
+          "sha512": "ab2aedc6148dd675a06f9f7ad338e097948aa85dc9038985b363868f5c02ce14ba0d84218bf0fa8392351a2369f81c2d9aa9ef2214b4be61f2df2b0bb46fc27b",
+          "size": 2383799
         },
         {
           "file": "fabric-api-0.141.6+1.21.11.jar",
           "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
           "sha512": "852d3682c4f353fd0ca86546af8578513e8bcf628377fa9d49c556bc59c5024c69ab56c92fc6dfba11fed19e4316a3f5636e7e07fd3d96f7043b531aef59b637",
           "size": 2426039
+        },
+        {
+          "file": "HypixelModAPI-1.0.1+build.1+mc1.21.jar",
+          "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/IkrpaHUp/HypixelModAPI-1.0.1%2Bbuild.1%2Bmc1.21.jar",
+          "sha512": "805d83cb72e4e07f7fa8f0dfd59f90f2018a29cf654d90daa8ba9425c9fe067d47ecc7d6283d8055419ab28b077c28e9daffbd973942a811f70ee565a752be96",
+          "size": 92963
         },
         {
           "file": "sodium-fabric-0.8.14+mc1.21.11.jar",
@@ -166,6 +178,16 @@
   "changelog": [
     {
       "date": "2026-11-30",
+      "fabric": "1.84.0",
+      "forge": "1.34.0",
+      "notes": [
+        "Hypixel Mod API supportt for the future and for improved party detection (for macros and presence.) The launcher installs the Hypixel Mod API automatically.",
+        "Overhauled discord rich presence (aint no one using it but just let me have this man its cool)",
+        "In parties, auto requeue only queues when you lead the party, and a new option queues once your whole party is dead in Murder Mystery, Bed Wars, Sky Wars and more."
+      ]
+    },
+    {
+      "date": "2026-11-30",
       "fabric": "1.83.1",
       "forge": "1.33.1",
       "notes": [
@@ -256,18 +278,6 @@
         "Hide scoreboard lines, make them bold or move them out into their own widget, saved separately for every game and lobby",
         "Auto GG now works at the end of every Hypixel game (it only worked on mm before, oopsies)",
         "Fixed the GLOBAL chat badge missing in games and arriving late in lobbies"
-      ]
-    },
-    {
-      "date": "2026-10-13",
-      "fabric": "1.75.2",
-      "forge": "1.27.2",
-      "notes": [
-        "Sound controls, edit the volume of any sound separately",
-        "HUD editor redesign",
-        "Chat badges, you can turn them off but i think theyre pretty and i worked hard on them :D",
-        "Nick alerts",
-        "Scoreboard background opacity slider, and an optional new look (its in beta cause i have big plans for it in the future)"
       ]
     }
   ]
