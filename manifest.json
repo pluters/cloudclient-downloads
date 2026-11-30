@@ -1,17 +1,17 @@
 {
   "profiles": {
     "forge-1.8.9": {
-      "version": "1.33.1",
+      "version": "1.33.2",
       "minecraft": "1.8.9",
       "loader": {
         "forge": "11.15.1.2318"
       },
       "mods": [
         {
-          "file": "cloudclient-forge-mc1.8.9-1.33.1.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.33.1.jar",
-          "sha512": "20d2bb4291efea318c9b87b928984ff55ca13ffac9afa24daf32f3b3a16a3ebb2e7a5f88bfbc176abf31a9c14f3dbd0167cf465359fe4d0271d9006755169ab2",
-          "size": 3397508
+          "file": "cloudclient-forge-mc1.8.9-1.33.2.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.33.2.jar",
+          "sha512": "b6a1bac4cf665206c3b8d5e26b597181a5a6dc9089cea8d88f9c9cb286c26c28fcfd167662a23b2882fe848c380387ebdac086c7ffb1db9cfa22a00cf17d861c",
+          "size": 3397800
         },
         {
           "file": "OptiFine_1.8.9_HD_U_M5.jar",
@@ -46,17 +46,17 @@
       ]
     },
     "fabric-1.21.11": {
-      "version": "1.83.1",
+      "version": "1.83.2",
       "minecraft": "1.21.11",
       "loader": {
         "fabric": "0.19.3"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc1.21.11-1.83.1.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.83.1.jar",
-          "sha512": "f20e5aef9af17066d6f15b6c3ca59615e86f270f10849918bb3cf473379ed1b0f71a5ab3d2cb997f897dd9b803cfce0dbc7ba30575c9b2ccf3f5a80703ae281c",
-          "size": 2372893
+          "file": "cloudclient-fabric-mc1.21.11-1.83.2.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.83.2.jar",
+          "sha512": "8902d1689e9e911aa14899a5739f5020e765dd1a8ad09c82f96eebdbe2a41cca45813543535b41872fd50541f213a4ac83c4d8683e621029422bfce0b211d558",
+          "size": 2373174
         },
         {
           "file": "fabric-api-0.141.6+1.21.11.jar",
