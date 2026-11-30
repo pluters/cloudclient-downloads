@@ -1,17 +1,17 @@
 {
   "profiles": {
     "forge-1.8.9": {
-      "version": "1.34.0",
+      "version": "1.35.2",
       "minecraft": "1.8.9",
       "loader": {
         "forge": "11.15.1.2318"
       },
       "mods": [
         {
-          "file": "cloudclient-forge-mc1.8.9-1.34.0.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.34.0.jar",
-          "sha512": "7ae0e184e7cf13688c3fb680f15b47da6edd778b5e905c9888925623ce6ee8d78134fc96e4ad416b174462ff4fd4d929b3f3c719ff94af320de4666d727c5a21",
-          "size": 3409614
+          "file": "cloudclient-forge-mc1.8.9-1.35.2.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.35.2.jar",
+          "sha512": "3bf268c85032e681a58aa43530af3df51e6b29306b82db472374df17ee98da1e572f36210581dfa05fd3d7aa9a502ea7dee5f62a6b0a8c482628db7d621075a8",
+          "size": 3472405
         },
         {
           "file": "HypixelModAPI-1.0.3.jar",
@@ -52,17 +52,17 @@
       ]
     },
     "fabric-1.21.11": {
-      "version": "1.84.0",
+      "version": "1.85.2",
       "minecraft": "1.21.11",
       "loader": {
         "fabric": "0.19.3"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc1.21.11-1.84.0.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.84.0.jar",
-          "sha512": "ab2aedc6148dd675a06f9f7ad338e097948aa85dc9038985b363868f5c02ce14ba0d84218bf0fa8392351a2369f81c2d9aa9ef2214b4be61f2df2b0bb46fc27b",
-          "size": 2383799
+          "file": "cloudclient-fabric-mc1.21.11-1.85.2.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.85.2.jar",
+          "sha512": "c58d83c654b8a45905ccc2f048804d1fc97d40c71af1397b0ede47f76391a36b3762aaf0306cb22c306ca8737aaa05a6b00b2664a473f1c3622670965a6774ae",
+          "size": 2445283
         },
         {
           "file": "fabric-api-0.141.6+1.21.11.jar",
@@ -177,6 +177,17 @@
   },
   "changelog": [
     {
+      "date": "2026-12-01",
+      "fabric": "1.85.2",
+      "forge": "1.35.2",
+      "notes": [
+        "Toggle sprint stays on through relogs and server swaps until the game closes",
+        "Tab list can be moved and resized in the hud editor",
+        "Chat history can be set to keep everything until the game closes",
+        "Chat export saves a text file, with filters for player chat, party guild and dms, joins and leaves, and server lines"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "fabric": "1.84.0",
       "forge": "1.34.0",
@@ -265,19 +276,6 @@
         "Pick which stats each piece shows, plus role colours, etc",
         "The scoreboard hides itself during a round while the role HUD is on (can be turned off)",
         "Optional ding when your bow or knife is ready again, with its own volume"
-      ]
-    },
-    {
-      "date": "2026-10-14",
-      "fabric": "1.76.1",
-      "forge": "1.28.1",
-      "notes": [
-        "Rank badges like the channel badges",
-        "More nbametag icons plus a 16 by 16 grid to draw your own which others can see. Please no penises.",
-        "Status bars: hide, move or resize health, hunger, armor, air and the XP bar",
-        "Hide scoreboard lines, make them bold or move them out into their own widget, saved separately for every game and lobby",
-        "Auto GG now works at the end of every Hypixel game (it only worked on mm before, oopsies)",
-        "Fixed the GLOBAL chat badge missing in games and arriving late in lobbies"
       ]
     }
   ]
