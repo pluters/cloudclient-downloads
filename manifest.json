@@ -193,23 +193,23 @@
       ]
     },
     "rhea-1.8.9": {
-      "version": "1.35.2-olympus.16",
+      "version": "1.35.2-olympus.17",
       "minecraft": "1.8.9",
       "loader": {
         "ornithe": "0.20.1-gen2"
       },
       "mods": [
         {
-          "file": "cloudclient-ornithe-mc1.8.9-1.35.2-olympus.16.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/rhea-1.8.9/cloudclient-ornithe-mc1.8.9-1.35.2-olympus.16.jar",
-          "sha512": "e9988059014e0750f48a3795484d8421704f654a2fa343f1d06592d2d591ce07bee51c16af09100272539d87e1f8b664bffe20bcef93869a50a4c92240367aaf",
-          "size": 2851203
+          "file": "cloudclient-ornithe-mc1.8.9-1.35.2-olympus.17.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/rhea-1.8.9/cloudclient-ornithe-mc1.8.9-1.35.2-olympus.17.jar",
+          "sha512": "40b8c8564b1f40a0d687b0e7718c6d4f4765f76eacec3a36c2fa497b03b823e0ccb903dbf6e21f3b34cc7ff1015443c2c5c553a4159a22bca9fb65a6db1ef966",
+          "size": 2851532
         },
         {
-          "file": "rhea-0.4.0.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/rhea-1.8.9/rhea-0.4.0.jar",
-          "sha512": "e04a24e952f1a52af6006ff064a1e764fc61a1d6f860198a3c575ab7957895b608d31073693ffc7372350a84ef9a8132a9c3cff2fea855bf58b6a711e0bc17b7",
-          "size": 2006369
+          "file": "rhea-0.4.1.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/rhea-1.8.9/rhea-0.4.1.jar",
+          "sha512": "d4b32ca244d49fb108820b4dc9804c2dc2136cdf82b43b82f69725a6b0504df7c3bbf762af76a158b2d8698f090ab9a707071c6c0149996480105f75e02c45cd",
+          "size": 2008515
         },
         {
           "file": "pylon-0.3.0.jar",
@@ -275,6 +275,15 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-11",
+      "fabric": "1.85.2+2",
+      "forge": "1.35.2",
+      "rhea": "1.35.2-olympus.17",
+      "notes": [
+        "Rhea: fixed the scoreboard issues and a new mipmap type option (quality page) to fix the leaves rendering issue"
+      ]
+    },
     {
       "date": "2026-12-01",
       "fabric": "1.85.2",
@@ -363,18 +372,6 @@
       "notes": [
         "New clean screenshot key that saves a screenshot without the chat or the HUD.",
         "So get to taking screenshots and making more memories :)"
-      ]
-    },
-    {
-      "date": "2026-10-14",
-      "fabric": "1.77.1",
-      "forge": "1.29.1",
-      "notes": [
-        "Murder Mystery role HUD: the scoreboard's stats as separate pieces",
-        "Three starting designs to pick from, top strip, crosshair focus and cute tiles. Any piece can be mixed in with any design",
-        "Pick which stats each piece shows, plus role colours, etc",
-        "The scoreboard hides itself during a round while the role HUD is on (can be turned off)",
-        "Optional ding when your bow or knife is ready again, with its own volume"
       ]
     }
   ]
