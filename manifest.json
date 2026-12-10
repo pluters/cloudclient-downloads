@@ -193,7 +193,7 @@
       ]
     },
     "rhea-1.8.9": {
-      "version": "1.35.2-olympus.17",
+      "version": "1.35.2-olympus.17+2",
       "minecraft": "1.8.9",
       "loader": {
         "ornithe": "0.20.1-gen2"
@@ -206,10 +206,10 @@
           "size": 2851532
         },
         {
-          "file": "rhea-0.4.1.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/rhea-1.8.9/rhea-0.4.1.jar",
-          "sha512": "d4b32ca244d49fb108820b4dc9804c2dc2136cdf82b43b82f69725a6b0504df7c3bbf762af76a158b2d8698f090ab9a707071c6c0149996480105f75e02c45cd",
-          "size": 2008515
+          "file": "rhea-0.4.2.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/rhea-1.8.9/rhea-0.4.2.jar",
+          "sha512": "1a1f9bdaf8117518758daf60985a622dc876e8eecd4c2d0ce61466f8fec1e09c53d1759e48b340e7e268f3433c8719f10c1c85d3e32da92edc1a5341faf80d6d",
+          "size": 2010151
         },
         {
           "file": "pylon-0.3.0.jar",
