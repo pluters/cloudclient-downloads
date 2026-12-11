@@ -52,17 +52,17 @@
       ]
     },
     "fabric-1.21.11": {
-      "version": "1.85.2+2",
+      "version": "1.90.0",
       "minecraft": "1.21.11",
       "loader": {
-        "fabric": "0.19.3"
+        "fabric": "0.20.1"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc1.21.11-1.85.2.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.85.2.jar",
-          "sha512": "c58d83c654b8a45905ccc2f048804d1fc97d40c71af1397b0ede47f76391a36b3762aaf0306cb22c306ca8737aaa05a6b00b2664a473f1c3622670965a6774ae",
-          "size": 2445283
+          "file": "cloudclient-fabric-mc1.21.11-1.90.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.90.0.jar",
+          "sha512": "f701cf099e977cc2c805a567e3745846db44879798d8d5fb1e1350c8a30fcef5a8dece2b07b3735cc02b74ab754143fe214be9083e6dbc2d801eaf9ec451eb3c",
+          "size": 2459348
         },
         {
           "file": "fabric-api-0.141.6+1.21.11.jar",
@@ -77,10 +77,10 @@
           "size": 92963
         },
         {
-          "file": "sodium-fabric-0.8.14+mc1.21.11.jar",
-          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar",
-          "sha512": "04c43f9e8534b87a52c42ffd51b0e344d4ef92dc9cc52da33d13af6a18bf74b05380d2027f1e0db982698d0aff274c42741c1e21b313b0cd75ed3af005fc98d9",
-          "size": 1909150
+          "file": "sodium-fabric-0.8.15+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar",
+          "sha512": "3b1b7f8616e65abeff433f7f104b58aa23ae8dc600452bbf44fc31fa384732a5d006df332dfb9784cf2a2eac220fc48ebc7547c023ad564f404a034b4b20fdb5",
+          "size": 1915377
         },
         {
           "file": "lithium-fabric-0.21.4+mc1.21.11.jar",
@@ -119,10 +119,10 @@
           "size": 1148427
         },
         {
-          "file": "BadOptimizations-2.4.1-1.21.11.jar",
-          "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Q3Dusz2j/BadOptimizations-2.4.1-1.21.11.jar",
-          "sha512": "ff91f1866f21a13a32d379080b8efb5d4e07577591228c1d307b34d052696c9bdcbaf7706208dfbac56abc2c29482a15edcbf11f69fc0a01e459c4c20a5c2c28",
-          "size": 269545
+          "file": "BadOptimizations-3.0.1-1.21.10-11.jar",
+          "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/v0MMPMmh/BadOptimizations-3.0.1-1.21.10-11.jar",
+          "sha512": "e1161262f2e71f5c0a951fc9a95c72e960710f59ae89f5732351a7268fd83ac8315a5448241852fcbd2796e114a9b21473e72e72b6e94a98fe7d5262cd09d02b",
+          "size": 130191
         },
         {
           "file": "particle_core-0.3.2+1.21.11.jar",
@@ -149,16 +149,16 @@
           "size": 219961
         },
         {
-          "file": "sodium-extra-fabric-0.9.4+mc1.21.11.jar",
-          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/oqoegXMw/sodium-extra-fabric-0.9.4%2Bmc1.21.11.jar",
-          "sha512": "65d1c245ffc89efd8a3c9412efd4f11c2d365be2c15ec8a5edb8da4b9bca5537dea62bf0fd04462c34e2f785a9b3980b54d506a377bdb6f263a177b1d0e06edc",
-          "size": 471588
+          "file": "sodium-extra-fabric-0.9.6+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/FHJKuXxl/sodium-extra-fabric-0.9.6%2Bmc1.21.11.jar",
+          "sha512": "71ab2ff88c5dfcd1908cdda802f4e84c9e5c82187a14c3fc3f8a9841eea80053a68e4e10d142144780198c3c0cfce8872bd64de295ad3d5dde08e068661b6ae3",
+          "size": 487570
         },
         {
-          "file": "reeses-sodium-options-fabric-2.2.4+mc1.21.11.jar",
-          "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/ffpCc8nY/reeses-sodium-options-fabric-2.2.4%2Bmc1.21.11.jar",
-          "sha512": "224e324effcaa03a38582b05c09cbd79a5922e916888b45849d966a6a7f30a7be18a8cc2ea09f44e79e6ea1a8d143a28c3cbfafdb398025b48ab1a1a7d71fd49",
-          "size": 258250
+          "file": "reeses-sodium-options-fabric-2.2.9+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/plO4qIIS/reeses-sodium-options-fabric-2.2.9%2Bmc1.21.11.jar",
+          "sha512": "b69b806e9936857ec4f032edfdfa35c6f6d38c631aa89dc29571eab370af723c0cea2f591d9906b832325613e5950db16b0b6ec9ffec4767743dd7236b270c12",
+          "size": 266268
         },
         {
           "file": "modmenu-17.0.1.jar",
@@ -179,16 +179,16 @@
           "size": 997125
         },
         {
-          "file": "nuit-fabric-1.0.0-beta.5+mc1.21.11.jar",
-          "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/5QKisAHR/nuit-fabric-1.0.0-beta.5%2Bmc1.21.11.jar",
-          "sha512": "a49df16f9b38b1458b445cbfa3cef87a0fd3030e5ce34566d6a312e5efab89b1248b1818507530123e482cb9db9969ebd31656584773d2c40a3864210da489ce",
-          "size": 778442
+          "file": "nuit-fabric-1.0.0+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/J8W7MU4w/nuit-fabric-1.0.0%2Bmc1.21.11.jar",
+          "sha512": "1b7281a89890b4eb049289696fe61a2b6d3420c20472532dcde3173b665a8ead082c98ff7d340823175c518c66188e87ad453ee5c89ee1c045c460c85432926f",
+          "size": 786671
         },
         {
-          "file": "nuit-interop-fabric-1.0.0-beta.5+mc1.21.11.jar",
-          "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/XwT74nbP/nuit-interop-fabric-1.0.0-beta.5%2Bmc1.21.11.jar",
-          "sha512": "13b1efa95f2ee36c31f67d301d6a20300e4144ed0993e14f4f109dbcd0144a09c7b4a51dcc583b821b7066dd13d97084aee762e8009e8e00eb2ad6111df0d68d",
-          "size": 766997
+          "file": "nuit-interop-fabric-1.0.0+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/iX8RuwMO/nuit-interop-fabric-1.0.0%2Bmc1.21.11.jar",
+          "sha512": "077f7b0e0dc0209ee60eff6961c28fdca0bef6363ee6eedee519d2299b2c7cdf4ca51f496f3d8e1d64329f2b7b40ffba648c413bb16dcef52ee958d5c071997e",
+          "size": 774825
         }
       ]
     },
@@ -272,9 +272,573 @@
           "size": 61739
         }
       ]
+    },
+    "fabric-26.1.2": {
+      "version": "1.90.0",
+      "minecraft": "26.1.2",
+      "loader": {
+        "fabric": "0.20.1"
+      },
+      "mods": [
+        {
+          "file": "cloudclient-fabric-mc26.1.2-1.90.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.1.2/cloudclient-fabric-mc26.1.2-1.90.0.jar",
+          "sha512": "35576b01e971d383eba0f1c3005f4bc8ba9428656a9a7bfaaa6ade624ba28e8653e96d2469beceba2359bd63894ba8b252f284132de9c7a487282a2e668763cd",
+          "size": 2445592
+        },
+        {
+          "file": "fabric-api-0.155.3+26.1.2.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/3dM0X6ou/fabric-api-0.155.3%2B26.1.2.jar",
+          "sha512": "fa0308b42e9cd0dc3ff946f246d199d74547e0c946d7e3c9780a2537155307baf25129f69bd1349273babf879ffb4608b7e4af0740938f9c0f7b371b1c67d6ca",
+          "size": 2521340
+        },
+        {
+          "file": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+          "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/9AogwMDM/HypixelModAPI-1.0.3%2Bbuild.1%2Bmc26.1.jar",
+          "sha512": "fbbbb1b8460e19661b93dc1d3b51f3d79f69b4e3b12825e595ce8d1c866df4cd00f9903c9c0533d2d2784201c46012c4a59862ba185ffd9ce2ccedc4f14638b1",
+          "size": 94311
+        },
+        {
+          "file": "sodium-fabric-0.9.4+mc26.1.2.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/PpYtWuMk/sodium-fabric-0.9.4%2Bmc26.1.2.jar",
+          "sha512": "3ce85d6e3d551f2c5492e039ec5469e453b4da37e686756fe15f8b01666bd24418057259ee1a7f97510673f995ead93aa0d70504a3b0b9162e134af97e63f6e5",
+          "size": 1965584
+        },
+        {
+          "file": "lithium-fabric-0.24.7+mc26.1.2.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Oqq8TOAV/lithium-fabric-0.24.7%2Bmc26.1.2.jar",
+          "sha512": "37240bdbf93c19fdc6aa632d89223639f0ef9d923ee1793b33d624946b0482cc972834049ed07d71db3494e16c9de68e755937aac7c4ac5d7291bd38c1425899",
+          "size": 912821
+        },
+        {
+          "file": "ferritecore-9.0.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+          "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+          "size": 72677
+        },
+        {
+          "file": "ImmediatelyFast-Fabric-1.15.3+26.1.jar",
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/xOA9hbpf/ImmediatelyFast-Fabric-1.15.3%2B26.1.jar",
+          "sha512": "b665037aee8e76e330f068f640b340b97ce8c0c0e940dfccda8a5b00f772dfa9b2d20594bb950e4f2595b359ad3c27190a4d998da28d4507a9747ab507980d11",
+          "size": 310057
+        },
+        {
+          "file": "entityculling-fabric-1.11.3-mc26.1.jar",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/VhQ51u7a/entityculling-fabric-1.11.3-mc26.1.jar",
+          "sha512": "fa0ffcfea876243b860f582c7304454f7e4063052fdac2931fbd13f5c9e79ba4d47a0f1249af10c0829107126295b25fd664215bc73cd6f7706ec8f9fe3c80c4",
+          "size": 1506721
+        },
+        {
+          "file": "moreculling-fabric-26.1.2-1.7.4.jar",
+          "url": "https://cdn.modrinth.com/data/51shyZVL/versions/hS47fcKO/moreculling-fabric-26.1.2-1.7.4.jar",
+          "sha512": "84202090cd66db452696155071b0bce78523ed7e09f3e23e12724040ba50361f685f758e648d8e3af297cf6d093379d5419d6ee57f36fe7f8f8f0dba517565c3",
+          "size": 362035
+        },
+        {
+          "file": "cloth-config-26.1.154.jar",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/GFM8zh9J/cloth-config-26.1.154.jar",
+          "sha512": "8bfb75f2cac0a9910316c6a368a228c0f8f1261ac6f03dec5fba594e1619ac04334a3df4fb29778d61d0b8290d55949371a523d722b35501bf9a2902956d3b17",
+          "size": 1135373
+        },
+        {
+          "file": "BadOptimizations-3.0.2-26.1-4.jar",
+          "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
+          "sha512": "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0",
+          "size": 75769
+        },
+        {
+          "file": "particle_core-0.3.2+26.1.jar",
+          "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/EkGqhJyz/particle_core-0.3.2%2B26.1.jar",
+          "sha512": "871a6f289d3b599f973ba121306d51811dbeb1a42bb800d4cd3cb00c8d41bd7f47d0694eb5ea8f67b82e466d74dcb0901482b08cabafacdb814e97294c0e746c",
+          "size": 141181
+        },
+        {
+          "file": "fzzy_config-0.7.7+26.1.jar",
+          "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/Ugxie86a/fzzy_config-0.7.7%2B26.1.jar",
+          "sha512": "c5655807d1c80dd3cdd899435f7938ef9875c5cf5e86bae2313a5e0b2751ed33edeb6b2dce4a8ac4178fda90622008047524b92533466e44920dca4191fe4006",
+          "size": 2395002
+        },
+        {
+          "file": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+          "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
+          "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d",
+          "size": 8142878
+        },
+        {
+          "file": "dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/HV67Kt1R/dynamic-fps-3.11.7%2Bminecraft-26.1.0-fabric.jar",
+          "sha512": "5feb34934f1f20d0fe65546f65084e9c59ed0ec8e9e80e91dd3ed80dbfc70212bf8cf31f078dc9e7a429edbe5f63774b200c8bd50c8726c4bcd9c74d9b696ab5",
+          "size": 187418
+        },
+        {
+          "file": "sodium-extra-fabric-0.9.6+mc26.1.2.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/JE5hK7a0/sodium-extra-fabric-0.9.6%2Bmc26.1.2.jar",
+          "sha512": "e2a6867fc5c76d598b6499d73229008c316d1c70d812d08dd3d14762e0307bd724e7c0d1499a57de38b2093cb394ee228dc4d15d7d624075755c74a87fc238bc",
+          "size": 495985
+        },
+        {
+          "file": "reeses-sodium-options-fabric-2.2.9+mc26.1.2.jar",
+          "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/5cMwdl7G/reeses-sodium-options-fabric-2.2.9%2Bmc26.1.2.jar",
+          "sha512": "fb07caf277ea2246719df2591c63bcba8a167b3c2b024dce949ef1104415fa28821c3e825ed4bb42fd1e6d142fe939bb2fea66ff8bc6d4f011ce817fa3e9e2fb",
+          "size": 268497
+        },
+        {
+          "file": "modmenu-18.0.2.jar",
+          "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/ZJ6YTrMY/modmenu-18.0.2.jar",
+          "sha512": "37393e1d4a23a548463e92eb0687af69034ee7c308bd1d2d27d78df0292f124c4463f19d4b53128b59cda4e02d01d7ae09f06456d10abde19b6e450163e50e97",
+          "size": 859999
+        },
+        {
+          "file": "placeholder-api-3.0.0+26.1.jar",
+          "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/b3IPAHgB/placeholder-api-3.0.0%2B26.1.jar",
+          "sha512": "b559da0f13fef17967f2aff1d06b00995c7db21d9d5b7b580ab6eafdf2365e4ac86a7d094c2b481160a942f291bc2595f2cb8c91ce5e169f1c2f461782ecd2a8",
+          "size": 254376
+        },
+        {
+          "file": "continuity-3.0.1-beta.2+26.1.jar",
+          "url": "https://cdn.modrinth.com/data/1IjD5062/versions/l1mM6Ov7/continuity-3.0.1-beta.2%2B26.1.jar",
+          "sha512": "759aa6443b37f7f85e04e3a4477180570ebe28b24adb95484e9236d065b68d35845b7eaeded3a97b9c8aae0bc69edf8ae3356640d62b71fe7a8789c615ade0e2",
+          "size": 1040001
+        },
+        {
+          "file": "nuit-fabric-1.0.0+mc26.1.2.jar",
+          "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/cr3MKmQk/nuit-fabric-1.0.0%2Bmc26.1.2.jar",
+          "sha512": "9b6c727ae96c4efa0b7a0e79c396b9b5e593bb0625f1e0a98aa8d1691782b8292f079baaad2073aff51f6061a6aa88d1b4176b3e8b8cd86c680d6abb044d07a3",
+          "size": 781460
+        },
+        {
+          "file": "nuit-interop-fabric-1.0.0+mc26.1.2.jar",
+          "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/AlbT3yOr/nuit-interop-fabric-1.0.0%2Bmc26.1.2.jar",
+          "sha512": "cf183a4b34905a9639e6ec9007b339d8ce49cf00dfcb79c66a9bae49d9cb95a7f0c84295e0b5bf8073c14d523f19add455de71d9700da14d0bd3a9c235e92cfa",
+          "size": 772105
+        }
+      ]
+    },
+    "fabric-26.2": {
+      "version": "1.90.0",
+      "minecraft": "26.2",
+      "loader": {
+        "fabric": "0.20.1"
+      },
+      "mods": [
+        {
+          "file": "cloudclient-fabric-mc26.2-1.90.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.2/cloudclient-fabric-mc26.2-1.90.0.jar",
+          "sha512": "f77c4fcaf6266eb4c75298cafc03f6b7c34eab83913b31cebe3ae30d47808c3e75f8f3f331370db239aaa0da1f84dcfd4b03d8d09f8cf5cd34b6679f32b3c9a8",
+          "size": 2446968
+        },
+        {
+          "file": "fabric-api-0.161.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/cSTVVyPF/fabric-api-0.161.1%2B26.2.jar",
+          "sha512": "621b358bee5b9ffd09d70f8a540d78a2383bd3accff0345b1adb9596ea6364fd55aa420ee7624375b2904423e0bcca71c7e5f5776c29fcc1bf8a7a0495b55444",
+          "size": 2574576
+        },
+        {
+          "file": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+          "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/9AogwMDM/HypixelModAPI-1.0.3%2Bbuild.1%2Bmc26.1.jar",
+          "sha512": "fbbbb1b8460e19661b93dc1d3b51f3d79f69b4e3b12825e595ce8d1c866df4cd00f9903c9c0533d2d2784201c46012c4a59862ba185ffd9ce2ccedc4f14638b1",
+          "size": 94311
+        },
+        {
+          "file": "sodium-fabric-0.9.4+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ptevCkYt/sodium-fabric-0.9.4%2Bmc26.2.jar",
+          "sha512": "2785909f8c834ea867084af1b5b172be770e59e015dacacff9cf3ba36b152fc80646353f5a93cadd03ab23833d3093c8be520267545dac8b6abc0addc57da40a",
+          "size": 1919209
+        },
+        {
+          "file": "lithium-fabric-0.25.3+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/f7vZ0VWU/lithium-fabric-0.25.3%2Bmc26.2.jar",
+          "sha512": "148b638f3c6229fbaf487120a2344a0af5e411a5aa6533d5db9d75da0a8c0d8304f63eb4cca13f4d03b2c9b4c23d559dd74c1d832422ef8a3087bd005e62a8bd",
+          "size": 912850
+        },
+        {
+          "file": "ferritecore-9.0.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+          "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+          "size": 72677
+        },
+        {
+          "file": "ImmediatelyFast-Fabric-1.16.5+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/pMWERcSu/ImmediatelyFast-Fabric-1.16.5%2B26.2.jar",
+          "sha512": "5836b089072c0fd796613d42c3bd01c7e401b6ad53de80328bb9d74d585de9be0ff0cfc4d6ffa1ed41008750573b0525eff8c064162a2f724ad16817a8fdaf22",
+          "size": 100500
+        },
+        {
+          "file": "entityculling-fabric-1.12.3-mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/Ninn8CgH/entityculling-fabric-1.12.3-mc26.2.jar",
+          "sha512": "38c8648762062722f510ff7c61cba6e5c03dbaa601566d9752611eb699964a21637de6ffb910337cc173cf35cb28f8ecf6be34394e27b6722a00175b77335f44",
+          "size": 1525474
+        },
+        {
+          "file": "moreculling-fabric-26.2-1.8.4.jar",
+          "url": "https://cdn.modrinth.com/data/51shyZVL/versions/raGdCS1A/moreculling-fabric-26.2-1.8.4.jar",
+          "sha512": "a49690837d76a8e5ce715e72f011f6428503553a151cd5faa951ec3563bba5fad21b445c134e7cf965b12707ca936439c8f76011764c67bdbc4c09c66e6c06d1",
+          "size": 365373
+        },
+        {
+          "file": "cloth-config-26.2.155.jar",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/Nv3xnWXd/cloth-config-26.2.155.jar",
+          "sha512": "37b1e402f0df5a383656e21a38ee18cdd15cb4ba3fb62fbeba82ef4b959a4479fc32718ac0d9d154a7d9104c5f7315bfa67dbeced0b8ff240b8039d4848d5df1",
+          "size": 1135186
+        },
+        {
+          "file": "BadOptimizations-3.0.2-26.1-4.jar",
+          "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
+          "sha512": "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0",
+          "size": 75769
+        },
+        {
+          "file": "particle_core-0.3.3+fix1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/NPLw1nMG/particle_core-0.3.3%2Bfix1%2B26.2.jar",
+          "sha512": "7818227221913c2be92f7ef2882abfa85629e126fdd86c5715772df27334c1774aa30a87e88cd373d7d65cebdde2576592b10767ac62fcb5de2cf54d41a8bca5",
+          "size": 141191
+        },
+        {
+          "file": "fzzy_config-0.7.7+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/tZ4vc79R/fzzy_config-0.7.7%2B26.2.jar",
+          "sha512": "fb8f7f838eaf469e5e545132f264a9f6cdc36bb99a4a7e1ce77f9915a2aa7b7e630692103169a64f55dbe5e5c9a224e0b026a98a027c6c13a819727ef2dde57e",
+          "size": 2395514
+        },
+        {
+          "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+          "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+          "size": 8344584
+        },
+        {
+          "file": "dynamic-fps-3.11.11+minecraft-26.2.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Sv2umZQf/dynamic-fps-3.11.11%2Bminecraft-26.2.0-fabric.jar",
+          "sha512": "bbd98e33eec00923313e84205462b9891b183cda4badfc1299be47d90f49b870fa361470535931a411c2f5119e0f91929e145e40404ff6886ea857c74d352d37",
+          "size": 190167
+        },
+        {
+          "file": "sodium-extra-fabric-0.9.6+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/JLwO95QA/sodium-extra-fabric-0.9.6%2Bmc26.2.jar",
+          "sha512": "598668529a084e6a0e5b36645dd963c8d02c322773c3b2d0b439223ba61a4d438d70ac8ab3d99c2a207d1fe24d11630f3fba04d63ed9dbe1697ee0447db29c98",
+          "size": 502171
+        },
+        {
+          "file": "reeses-sodium-options-fabric-2.2.9+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/fZ8fhgCc/reeses-sodium-options-fabric-2.2.9%2Bmc26.2.jar",
+          "sha512": "2e4d780069a9e09262cc11152c25bd6778715fa313c6e800c35f9b38da923a35fc83805498bd2b3f17f58c77aa3403ad26161cc7d7a42bbe7fe5a1fec11bccff",
+          "size": 268482
+        },
+        {
+          "file": "modmenu-20.0.5.jar",
+          "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar",
+          "sha512": "2b33d7977575428211a9ed9c9a26da68e862475d2e3ba6439758557cd9579c48672549a721b4978e953b5ab420cc1fc9de84642f71ef5e4bbd2d97b56fa72a5f",
+          "size": 858928
+        },
+        {
+          "file": "placeholder-api-3.1.0-beta.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/NDqH16LT/placeholder-api-3.1.0-beta.1%2B26.2.jar",
+          "sha512": "07b6fc802559d54ec6577f6e2788926ef391d755206c2bfb0528280977885cae4bc0c517d8a53eb6f34092015ebe6c41210627d255aa6504662daefa8fb76397",
+          "size": 254973
+        },
+        {
+          "file": "continuity-3.0.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/1IjD5062/versions/mgUN5Xz2/continuity-3.0.1%2B26.2.jar",
+          "sha512": "3436b39fcdddce87f8eda0f35095067477636df2667195df3cb8eae2d002d3ff8ac44de97332668ee50e13ad91be5c532cbc6121878f1e6c904c98c1c9c67c0b",
+          "size": 1040013
+        },
+        {
+          "file": "nuit-fabric-1.0.0+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/khLul6uW/nuit-fabric-1.0.0%2Bmc26.2.jar",
+          "sha512": "6498e49f8a292aecd3fb8b501d99611e0d64a142acaf0dcb99e9e36638adfa8a9f12fbe82ae38a45c4f3fdb60f58d1fe5cf4811be4fd0476a83af32f263812b8",
+          "size": 785130
+        },
+        {
+          "file": "nuit-interop-fabric-1.0.0+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/BhXXazxK/nuit-interop-fabric-1.0.0%2Bmc26.2.jar",
+          "sha512": "52006491584506dcc9bc848df35b61e257e82d9cb8354de9c8d5933025f9b0f4e2f24f4d6faacfc9e6ec705380690b44364afb315be1316293550f4a609f9b82",
+          "size": 771642
+        }
+      ]
+    },
+    "fabric-26.3": {
+      "version": "1.90.0",
+      "minecraft": "26.3",
+      "loader": {
+        "fabric": "0.20.1"
+      },
+      "mods": [
+        {
+          "file": "cloudclient-fabric-mc26.3-1.90.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.3/cloudclient-fabric-mc26.3-1.90.0.jar",
+          "sha512": "5f9fc30db90682486c84d34571f62e7c81fe210767f7034c44a0807f8e02dafdb759d0cff0428732232b2ea13dbd7d59f8c3de67a7873ebdff7dec485311d04a",
+          "size": 2447181
+        },
+        {
+          "file": "fabric-api-0.169.0+26.3.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
+          "sha512": "de3cf06d71059aeaf57f8e24ef32ca32316ef0d97b499998797807c30d87509868dad221d752658d50f0a4940342cd4dbe11ded3aa7a04b8c9c3c2c2c86b6772",
+          "size": 1830910
+        },
+        {
+          "file": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+          "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/9AogwMDM/HypixelModAPI-1.0.3%2Bbuild.1%2Bmc26.1.jar",
+          "sha512": "fbbbb1b8460e19661b93dc1d3b51f3d79f69b4e3b12825e595ce8d1c866df4cd00f9903c9c0533d2d2784201c46012c4a59862ba185ffd9ce2ccedc4f14638b1",
+          "size": 94311
+        },
+        {
+          "file": "sodium-fabric-0.9.4+mc26.3.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar",
+          "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b",
+          "size": 1918734
+        },
+        {
+          "file": "lithium-fabric-0.26.6+mc26.3.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
+          "sha512": "4c607a6088867b424d3b1ada329dc073090c617f85ca4eb8311bf415e57a499d4c0b02d6fbe3a54cadbe57b36cca6e16871371982dc4316bf37075fa95558403",
+          "size": 924614
+        },
+        {
+          "file": "ferritecore-9.0.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+          "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+          "size": 72677
+        },
+        {
+          "file": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/3MP9UR23/ImmediatelyFast-Fabric-1.17.1%2B26.3.jar",
+          "sha512": "8e139589fd995bce3d485a34d92a07243964212f7ed2e4fc2f6de5b9a74d0f59b03252e7ce40c64e006cf3e21bed5de27b830d33ef048b286e041f6178ad8428",
+          "size": 99586
+        },
+        {
+          "file": "entityculling-fabric-1.12.3-mc26.3.jar",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar",
+          "sha512": "a24630490778a954c48965e5ded3fe9f095389cd5617b839bb95365cd6fdb2b0cf371df693cd9f71d1e9027fefcbd6161f748d959981ebdd4e6b66b3eeeb41e4",
+          "size": 1525400
+        },
+        {
+          "file": "moreculling-fabric-26.3-1.9.2.jar",
+          "url": "https://cdn.modrinth.com/data/51shyZVL/versions/loquqFkT/moreculling-fabric-26.3-1.9.2.jar",
+          "sha512": "af1671ac30eee64bed3ef5eb874e71944ad6c41a084119d8416954bfedd969cfc2a10ae5760054e2f99ff3ad0fd57751f5248b046a20c3d71e49c7edcc03ca8a",
+          "size": 297119
+        },
+        {
+          "file": "cloth-config-fabric-26.3.161.jar",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar",
+          "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5",
+          "size": 1135028
+        },
+        {
+          "file": "BadOptimizations-3.0.2-26.1-4.jar",
+          "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
+          "sha512": "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0",
+          "size": 75769
+        },
+        {
+          "file": "particle_core-0.3.3+fix1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/NPLw1nMG/particle_core-0.3.3%2Bfix1%2B26.2.jar",
+          "sha512": "7818227221913c2be92f7ef2882abfa85629e126fdd86c5715772df27334c1774aa30a87e88cd373d7d65cebdde2576592b10767ac62fcb5de2cf54d41a8bca5",
+          "size": 141191
+        },
+        {
+          "file": "fzzy_config-0.7.7+fix3+26.3.jar",
+          "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/YkOumqzV/fzzy_config-0.7.7%2Bfix3%2B26.3.jar",
+          "sha512": "bbf47ab921fec1215d6e59ab0d875b565c22bbf039ae985b6e64313412b66835c443006c428ac9b8ef7ba396a4e0aa2bb0d65126c95a595bc56376655cb1c9ee",
+          "size": 2375413
+        },
+        {
+          "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+          "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+          "size": 8344584
+        },
+        {
+          "file": "dynamic-fps-3.11.11+minecraft-26.3.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/czyFT0J7/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar",
+          "sha512": "5f4c2ad222475af55b0607c866b0f71bb9cb5d6a1f374245f068b7e35ba29296ca4a78e45c885472e7d598144e01d673475d3aa1e297ad675f22f7235172a43b",
+          "size": 189665
+        },
+        {
+          "file": "sodium-extra-fabric-0.9.7+mc26.3.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar",
+          "sha512": "2cd810b93308e3bf9e52276131315d2a887c1c7bf4767581c58e37863171794e67a48d4eb097b21a310ecd93ab544b32ecda1ac5438b0fc1c33ffa2a40fbb0fc",
+          "size": 483057
+        },
+        {
+          "file": "reeses-sodium-options-fabric-2.2.9+mc26.3.jar",
+          "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/4J9doNaF/reeses-sodium-options-fabric-2.2.9%2Bmc26.3.jar",
+          "sha512": "06b52e1227c9ba98c99675aa499a74e327017283a5dbac2a45fe3c38b603dac24aa3593902181c5fd86f26c4c83733db740a7b616d13bcfb40ba7226366d60c6",
+          "size": 269171
+        },
+        {
+          "file": "modmenu-21.0.3.jar",
+          "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar",
+          "sha512": "571e6426c5b1c1ef948a7d98d42a57c24db115ac95ee9da9cab6a48cd153687fd51d248565ab501b6b042a6fbb436ee362b647a1adac887313f0c36492b6005b",
+          "size": 864145
+        },
+        {
+          "file": "placeholder-api-3.2.0+26.3.jar",
+          "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar",
+          "sha512": "eb2bb31e51068aad2581b7864ea7b11b1209ba1c2b27551cd5837d9b312b818b73bb47c06374b46b99b73401c62c6b6c115f702c55aed6afd467ad8ad6448de4",
+          "size": 254959
+        },
+        {
+          "file": "continuity-3.0.1+26.3.jar",
+          "url": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
+          "sha512": "1ec1e3b2f73c26b19445d664822a8936e9076f4d8855a2ed5fac19786daa8da42da8fdc9526c4a53c227a82819a87ad8e73d5b4fc003f6519c50454c33014f04",
+          "size": 1002033
+        },
+        {
+          "file": "nuit-fabric-1.0.0+mc26.3.jar",
+          "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/HWRWbb4u/nuit-fabric-1.0.0%2Bmc26.3.jar",
+          "sha512": "b9dc68813cc5439fb184331944cf79ff31daf91e3f7c0486b40d435d6607e9eb9964e1a28ad459e9b4655cca36594ee746ff3913cb3fe1d52b9024f487775f68",
+          "size": 797705
+        },
+        {
+          "file": "nuit-interop-fabric-1.0.0+mc26.3.jar",
+          "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/Dda2CG1t/nuit-interop-fabric-1.0.0%2Bmc26.3.jar",
+          "sha512": "5917731e6d5a4b5194ac5b35f931f23ffd46bb2ab27e4bf33505dd98f1c1e77faf11a324ca87aefef10b9d7a2d1983370df05f1cdd4d35df5392d1deac199578",
+          "size": 771911
+        }
+      ]
+    },
+    "fabric-26.4": {
+      "version": "1.90.0",
+      "minecraft": "26.4",
+      "loader": {
+        "fabric": "0.20.1"
+      },
+      "mods": [
+        {
+          "file": "cloudclient-fabric-mc26.4-1.90.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.4/cloudclient-fabric-mc26.4-1.90.0.jar",
+          "sha512": "757500c4f38aafca47c6fe5ae4dc032092f9f1a4ee29f5bbd626cf7d3a0dc4dff92b71fa1ee950ca11f91a0ef03ff67f4aecc001a673a7e5361564abb4502e70",
+          "size": 2447322
+        },
+        {
+          "file": "fabric-api-0.169.3+26.4.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/QTMtwM7B/fabric-api-0.169.3%2B26.4.jar",
+          "sha512": "4c9ff353ab454881448714bbbeceff68578822fb18455b6f2cd980ab43b3398b00a4bae06957c7f9bdc9ae3b800f27968530100f810eb194cb45cb32245b2f55",
+          "size": 1838436
+        },
+        {
+          "file": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+          "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/9AogwMDM/HypixelModAPI-1.0.3%2Bbuild.1%2Bmc26.1.jar",
+          "sha512": "fbbbb1b8460e19661b93dc1d3b51f3d79f69b4e3b12825e595ce8d1c866df4cd00f9903c9c0533d2d2784201c46012c4a59862ba185ffd9ce2ccedc4f14638b1",
+          "size": 94311
+        },
+        {
+          "file": "sodium-fabric-0.9.4+mc26.4.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
+          "sha512": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
+          "size": 2228088
+        },
+        {
+          "file": "lithium-fabric-0.27.0+mc26.4.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar",
+          "sha512": "1d0913abd81d71841010208f813e9c641a3072ee85a28f2fedc10138ac83d4a395270b624f7157431d31f73bfe2207c367ac82aa436963a62c0e69ed40ede0d6",
+          "size": 922379
+        },
+        {
+          "file": "ImmediatelyFast-Fabric-1.18.0+26.4.jar",
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/VMPIPJjH/ImmediatelyFast-Fabric-1.18.0%2B26.4.jar",
+          "sha512": "b17df2327e6053c9568cbee7bcd0f283b93f9520ebc70b5cfcd1499261ef8253d6216d932b1a288b561b2809c35804688df7f6948dae16f55a733d0b8be9895f",
+          "size": 105392
+        },
+        {
+          "file": "entityculling-fabric-1.12.3-mc26.4.jar",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar",
+          "sha512": "5daf2bded02d9c6648bea87febe9d2d5a870b66c36057543126bfb16efe10201ade14fd86a0627c4216f080c2f1cee405217205595d0cba51ef593e5de39d44f",
+          "size": 1525850
+        },
+        {
+          "file": "moreculling-fabric-26.4-1.10.0-beta.1.jar",
+          "url": "https://cdn.modrinth.com/data/51shyZVL/versions/cBIRPdu5/moreculling-fabric-26.4-1.10.0-beta.1.jar",
+          "sha512": "24fb0eb25b3fba3c1115e90e03c2cb324793503854331ae5c4cdc86745191d3d7122d7585c9cbe2fc736d114b1abfc909017754b85208dd7e4416ffad3e6557c",
+          "size": 297068
+        },
+        {
+          "file": "cloth-config-fabric-26.4.162.jar",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/k4CorR1W/cloth-config-fabric-26.4.162.jar",
+          "sha512": "6a44e638303add99f52b8ad0763d0d965cc1f16080b8abbcc37c6fd372624150240452a6eb6ba48af75aa70f920f46fd0a4ff5e4bbc97b603d7dd38619313f9a",
+          "size": 1133306
+        },
+        {
+          "file": "BadOptimizations-3.0.2-26.1-4.jar",
+          "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
+          "sha512": "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0",
+          "size": 75769
+        },
+        {
+          "file": "particle_core-0.3.3+26.4.jar",
+          "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/f2pDMBas/particle_core-0.3.3%2B26.4.jar",
+          "sha512": "92f89afe39d37a71581a1dcbfa70e329e691cc3992f7ac62d3e0b32230a3baae84a29001a4ccdca14f3e1e06efca2610927595040c794f4def1933107e4e0fb0",
+          "size": 139359
+        },
+        {
+          "file": "fzzy_config-0.7.7+26.4.jar",
+          "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/y3gu5Fw4/fzzy_config-0.7.7%2B26.4.jar",
+          "sha512": "e4a0ca02fd66e6d6dd7b3ca518616fb3cf1bb2853d1d05b0d5af54ba05e90ea026947bb85da9017b2e078943ce0a39e2cf2574d48a7a2348f14d46f39ab6f0ef",
+          "size": 2377950
+        },
+        {
+          "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+          "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+          "size": 8344584
+        },
+        {
+          "file": "dynamic-fps-3.11.11+minecraft-26.4.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/OmooUgIq/dynamic-fps-3.11.11%2Bminecraft-26.4.0-fabric.jar",
+          "sha512": "6939aea85bd6d643737c1b301359e8db23e561f8d76e225ff3e7d5673cbdcf52d5c6e16c9866a516203eef77685aed28d19ac172cab640022ab3bad017ce640c",
+          "size": 189539
+        },
+        {
+          "file": "sodium-extra-fabric-0.9.9+mc26.4.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/ay38rG5p/sodium-extra-fabric-0.9.9%2Bmc26.4.jar",
+          "sha512": "6afeba4628febd30677dedad78aba5b8cf2752da4b5363107828ab48bc3ad9f2027a1bdd475b9a72cf31c1de29a6129fc317aad8fb0472064832ae0f5bd568df",
+          "size": 484374
+        },
+        {
+          "file": "reeses-sodium-options-fabric-2.2.9+mc26.4.jar",
+          "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/Yswi3f0r/reeses-sodium-options-fabric-2.2.9%2Bmc26.4.jar",
+          "sha512": "498a89b4135723721b315533414d7bf2518b11466752e95a4889af06212a80ffeda4d2eca2ccd5105221d5592ae2892d300b4d13f8ea1dfdc7bc9569a58294df",
+          "size": 251176
+        },
+        {
+          "file": "modmenu-22.0.0-rc.1.jar",
+          "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/hlDwy5VJ/modmenu-22.0.0-rc.1.jar",
+          "sha512": "b22f11533868624e29e2d5127e683b8f0bc85f1692b40a18c7830f230bb9e5ae4fbb6f25339eef5ce55f15628fd25f75faf45c4620ead34cb5dc666d57984763",
+          "size": 897364
+        },
+        {
+          "file": "placeholder-api-3.3.0+26.4.jar",
+          "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/JQNA7QrS/placeholder-api-3.3.0%2B26.4.jar",
+          "sha512": "092b762b504baa51fa16a570571614574a496f689a6b7843b8081a41f558218d33b2ac9b0b46a8d281caa7040643b1d1899c796e6cb058055c50db00cfb83400",
+          "size": 256414
+        },
+        {
+          "file": "nuit-fabric-1.0.0+mc26.4.jar",
+          "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/EIBY5Qn5/nuit-fabric-1.0.0%2Bmc26.4.jar",
+          "sha512": "26b0f837a7b0fd5bae26ea25636e1e1071767645213cc6814d43ff77ac6c80861b83bb68c2b702753593b67880023fbc8606af55c717334ac5e8d41f2a2eaf9f",
+          "size": 800768
+        },
+        {
+          "file": "nuit-interop-fabric-1.0.0+mc26.4.jar",
+          "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/wnvb8Egg/nuit-interop-fabric-1.0.0%2Bmc26.4.jar",
+          "sha512": "51a530c2a7bb987d79383b334ec6938742eda33dff12737bc3085cd6c88809b542f1a609021ba88c890a46cacb881585043257ee4b2fb42ae61ada6b263c406a",
+          "size": 772271
+        }
+      ]
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-11",
+      "fabric": "1.90.0",
+      "forge": "1.35.2",
+      "rhea": "1.35.2-olympus.17+2",
+      "notes": [
+        "Added CC support for Minecraft 26.1.2, 26.2, 26.3 and 26.4.",
+        "Updated dependencies",
+        "Overall launcher cleanup and stuff or whatever",
+        "I recommend staying on 26.3 right now as 26.4 doesn't have support for continuity and ferritecore unless you don't care about that stuff"
+      ]
+    },
     {
       "date": "2026-12-11",
       "fabric": "1.85.2+2",
@@ -363,15 +927,6 @@
         "Improved color picker for someone who specifically wanted it",
         "Guild bridge tag for the bridge bot",
         "Fixed a bug prevalent for 1.8.9 in party games where nametags on mobs would not render unless you looked specifically at them"
-      ]
-    },
-    {
-      "date": "2026-10-25",
-      "fabric": "1.79.0",
-      "forge": "1.29.6",
-      "notes": [
-        "New clean screenshot key that saves a screenshot without the chat or the HUD.",
-        "So get to taking screenshots and making more memories :)"
       ]
     }
   ]

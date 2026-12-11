@@ -1,11 +1,11 @@
 {
-  "version": "0.5.1",
-  "notes": "cloud client launcher 0.5.1",
-  "pub_date": "2026-12-10T16:30:09.359Z",
+  "version": "0.7.0",
+  "notes": "cloud client launcher 0.7.0",
+  "pub_date": "2026-12-11T12:36:58.053Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTEF5ZldEQUVaSTBESmVJQWNRUjU5WmttZTltUnZFYWNKM3I2M1JUUXE2T0xhU05UWFpubUREcjlnNmJJd0R4aDJPV0NXbjJleGVZdmdBTExabjB4VWRRZHRIQlg1VmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIwMjAwCWZpbGU6Q2xvdWQgQ2xpZW50XzAuNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMQpMSEFlSzhlYTJ0bmtzU0ljVzU2cEE5cjV5akplREEzVFFtR3owajZuWGw4eVgrd2hmbEFQZWhmOWNJSnYrUEEveDkrVVVsQlBYQWpkYVFrMFNMTDZCUT09Cg==",
-      "url": "https://github.com/pluters/cloudclient-downloads/releases/download/launcher-v0.5.1/Cloud.Client_0.5.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTEF5ZldEQUVaSTh2emo0bFU1WUV5SjAzQjhWNGIzWEd1VHRKNVhrT09mMWpKTWM4OElzaThBL2ZVcGkxTTBEbmNTRU94TkxJaXV1bHh3Mk5KM1d0Z1kxK3F2VlFTdFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyMjQxCWZpbGU6Q2xvdWQgQ2xpZW50XzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMAppRDcxeUppQjlRNnEzNEpoVlNYWWJkdm5WTGRRekZUcll5QW45Q09rN0Mza2pucmNMK3c3RjFJa2o0ajhLeXVBRGZUYkhDWFFzNFVSbDZaUEIxM2VCZz09Cg==",
+      "url": "https://github.com/pluters/cloudclient-downloads/releases/download/launcher-v0.7.0/Cloud.Client_0.7.0_x64-setup.exe"
     }
   }
 }
