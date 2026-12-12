@@ -1,17 +1,17 @@
 {
   "profiles": {
     "forge-1.8.9": {
-      "version": "1.35.2",
+      "version": "1.36.0",
       "minecraft": "1.8.9",
       "loader": {
         "forge": "11.15.1.2318"
       },
       "mods": [
         {
-          "file": "cloudclient-forge-mc1.8.9-1.35.2.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.35.2.jar",
-          "sha512": "3bf268c85032e681a58aa43530af3df51e6b29306b82db472374df17ee98da1e572f36210581dfa05fd3d7aa9a502ea7dee5f62a6b0a8c482628db7d621075a8",
-          "size": 3472405
+          "file": "cloudclient-forge-mc1.8.9-1.36.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/forge-1.8.9/cloudclient-forge-mc1.8.9-1.36.0.jar",
+          "sha512": "3db0d0d56012ee0bcf2d0eb91d70a3756d3b948244f8318aed306e4bdf1b6168f8a856b9b7f084d3488990e1dda5807cab38433bfbfa5b3298364d521fdd6c7a",
+          "size": 2606467
         },
         {
           "file": "HypixelModAPI-1.0.3.jar",
@@ -52,17 +52,17 @@
       ]
     },
     "fabric-1.21.11": {
-      "version": "1.90.1",
+      "version": "1.91.0",
       "minecraft": "1.21.11",
       "loader": {
         "fabric": "0.20.1"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc1.21.11-1.90.1.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.90.1.jar",
-          "sha512": "337fd6c916c6ba2f0285d31db20921151022187bb3c008196cd0addb65d8094ac56a64d413df0e7891fc4b4b0e78f8269517556a0ddad25d0f316c3b7dae5e3d",
-          "size": 2459502
+          "file": "cloudclient-fabric-mc1.21.11-1.91.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-1.21.11/cloudclient-fabric-mc1.21.11-1.91.0.jar",
+          "sha512": "b76b833dfeb87ac496ab30a6b94637c4c4a7e3ee62419c9f092d4fc8396dee78efd19ad826adcab85fb9b4236e9851baf7e6223b33b997a732348f90a7a1b44f",
+          "size": 1570257
         },
         {
           "file": "fabric-api-0.141.6+1.21.11.jar",
@@ -193,17 +193,17 @@
       ]
     },
     "rhea-1.8.9": {
-      "version": "1.35.2-olympus.17+2",
+      "version": "1.36.0-olympus.17",
       "minecraft": "1.8.9",
       "loader": {
         "ornithe": "0.20.1-gen2"
       },
       "mods": [
         {
-          "file": "cloudclient-ornithe-mc1.8.9-1.35.2-olympus.17.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/rhea-1.8.9/cloudclient-ornithe-mc1.8.9-1.35.2-olympus.17.jar",
-          "sha512": "40b8c8564b1f40a0d687b0e7718c6d4f4765f76eacec3a36c2fa497b03b823e0ccb903dbf6e21f3b34cc7ff1015443c2c5c553a4159a22bca9fb65a6db1ef966",
-          "size": 2851532
+          "file": "cloudclient-ornithe-mc1.8.9-1.36.0-olympus.17.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/rhea-1.8.9/cloudclient-ornithe-mc1.8.9-1.36.0-olympus.17.jar",
+          "sha512": "4779bd0aab7ea612dd4738b4c73ab3213faa0dfe6d25f9199707c8dbb84bd226b6c422c360a56eb3060f827ee893281a2356804603315a0bddc39f912f405b78",
+          "size": 1964285
         },
         {
           "file": "rhea-0.4.2.jar",
@@ -274,17 +274,17 @@
       ]
     },
     "fabric-26.1.2": {
-      "version": "1.90.1",
+      "version": "1.91.0",
       "minecraft": "26.1.2",
       "loader": {
         "fabric": "0.20.1"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc26.1.2-1.90.1.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.1.2/cloudclient-fabric-mc26.1.2-1.90.1.jar",
-          "sha512": "8963550ef4d0f99c85801221e0ad1b63488ecb5a0b9356bef2f750b1d61c9e1db755f20da33f22422788c49a0be143649d8858348a5674193ed606592c7194f1",
-          "size": 2445840
+          "file": "cloudclient-fabric-mc26.1.2-1.91.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.1.2/cloudclient-fabric-mc26.1.2-1.91.0.jar",
+          "sha512": "71d75615dcd2eef8d9990e0302e0bbebcd177073f6855eb3ffd4bbc60a6bcdc852ad5770da664c1643eaf1bfb355c11dde546a2249d85246438a9ed3feb7cf72",
+          "size": 1561110
         },
         {
           "file": "fabric-api-0.155.3+26.1.2.jar",
@@ -415,17 +415,17 @@
       ]
     },
     "fabric-26.2": {
-      "version": "1.90.1",
+      "version": "1.91.0",
       "minecraft": "26.2",
       "loader": {
         "fabric": "0.20.1"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc26.2-1.90.1.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.2/cloudclient-fabric-mc26.2-1.90.1.jar",
-          "sha512": "cc6ce48aac7bd30abd7e4e906c70075e31ce5e251b00f1a46fc60734d723c13258e3226ab437b379ecc712853e0136c37c68edc1b6a436e891b5ccb07ae226bd",
-          "size": 2447213
+          "file": "cloudclient-fabric-mc26.2-1.91.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.2/cloudclient-fabric-mc26.2-1.91.0.jar",
+          "sha512": "e4d1d845d0525f46f178bc65ad2a49f451aad5218386692a77394d7a6ec22d13b5436551f7abef0ef0fcd580a3d7aa9957494e96ae9e94356380674428ca47bc",
+          "size": 1562202
         },
         {
           "file": "fabric-api-0.161.1+26.2.jar",
@@ -556,17 +556,17 @@
       ]
     },
     "fabric-26.3": {
-      "version": "1.90.1",
+      "version": "1.91.0",
       "minecraft": "26.3",
       "loader": {
         "fabric": "0.20.1"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc26.3-1.90.1.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.3/cloudclient-fabric-mc26.3-1.90.1.jar",
-          "sha512": "a92bcef25f53f0bd89e1a460d46f3a0f15b98812c5d885dd0aa32173eddec5ba702bcffd1368b17579269649384b2cf3e4d72c4148d22d64cf7a24cbf2821702",
-          "size": 2447427
+          "file": "cloudclient-fabric-mc26.3-1.91.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.3/cloudclient-fabric-mc26.3-1.91.0.jar",
+          "sha512": "57c26595f642478f66e1cf4e9c5213f49a797c45d89fa3bd60dd554e3ca8c30f2966292aa10b83accb9cc79f137b0ba7ab734014cd138a96a81c631bee9588ff",
+          "size": 1562357
         },
         {
           "file": "fabric-api-0.169.0+26.3.jar",
@@ -697,17 +697,17 @@
       ]
     },
     "fabric-26.4": {
-      "version": "1.90.1",
+      "version": "1.91.0",
       "minecraft": "26.4",
       "loader": {
         "fabric": "0.20.1"
       },
       "mods": [
         {
-          "file": "cloudclient-fabric-mc26.4-1.90.1.jar",
-          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.4/cloudclient-fabric-mc26.4-1.90.1.jar",
-          "sha512": "a93d0c5cbc9c1a06471907ddb2d7880bbf1f2775bdd3d491fb5aecf09741f8738fb594956518785da096c4821ca8c1fd00e2f53816be46f5a497d62771ff665f",
-          "size": 2447562
+          "file": "cloudclient-fabric-mc26.4-1.91.0.jar",
+          "url": "https://raw.githubusercontent.com/pluters/cloudclient-downloads/main/files/fabric-26.4/cloudclient-fabric-mc26.4-1.91.0.jar",
+          "sha512": "debe7e02f1efb5462c2bf297e03810a9b2be725cc247209e7ca5998147183718c6720c17327f6a2e8fc96eb04c9cf94ff3dcb927e2f2128dfd84c1a5a7c24f24",
+          "size": 1562449
         },
         {
           "file": "fabric-api-0.169.3+26.4.jar",
@@ -828,6 +828,18 @@
   },
   "changelog": [
     {
+      "date": "2026-12-12",
+      "fabric": "1.91.0",
+      "forge": "1.36.0",
+      "rhea": "1.36.0-olympus.17",
+      "notes": [
+        "The party HUD marks members who are dead and members who are elsewhere, and the autorq no longer queues when someone joined the party since the game started and is not in your game. You're welcome milky.",
+        "Clicking the image picker while it is already open no longer sends you back into the game.",
+        "Fixed a bug where disabling blindness also let you sprint with the effect active, creaaccidentally basically creating a cheat, oops uwu",
+        "Pet cosmetics have been removed for now."
+      ]
+    },
+    {
       "date": "2026-12-11",
       "fabric": "1.90.0",
       "forge": "1.35.2",
@@ -916,17 +928,6 @@
       "notes": [
         "FINALLY fixed fullbright after procrastinating over it, SHOULD work perfectly now",
         "Can now pick a front color for the cape if you want to use asmaller picture, for one"
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "fabric": "1.80.0",
-      "forge": "1.30.0",
-      "notes": [
-        "Custom capes now show over optifine capes so the optifine cape is still visible to everyone, no more disabling it",
-        "Improved color picker for someone who specifically wanted it",
-        "Guild bridge tag for the bridge bot",
-        "Fixed a bug prevalent for 1.8.9 in party games where nametags on mobs would not render unless you looked specifically at them"
       ]
     }
   ]
